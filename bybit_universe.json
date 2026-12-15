@@ -98,6 +98,7 @@
   "CSPR": "2026-10-16",
   "CTC": "2026-10-16",
   "CYBER": "2026-10-16",
+  "DATA": "2026-12-15",
   "DBR": "2026-10-16",
   "DEEP": "2026-10-16",
   "DEGEN": "2026-10-16",
@@ -340,6 +341,7 @@
   "USD1": "2026-10-16",
   "USDC": "2026-10-16",
   "USDE": "2026-10-16",
+  "USDG": "2026-12-15",
   "USDS": "2026-10-16",
   "USDT": "2026-10-16",
   "USDTB": "2026-10-16",
@@ -394,5 +396,5 @@
  },
  "note": "first-seen dates of Bybit spot base coins per CoinGecko; coins present at seeding carry the seed date and were NOT reported as listings",
  "seeded_at": "2026-10-16",
- "updated_at": "2026-12-14"
+ "updated_at": "2026-12-15"
 }
